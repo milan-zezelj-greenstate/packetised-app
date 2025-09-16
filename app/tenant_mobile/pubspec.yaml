@@ -1,0 +1,29 @@
+name: tenant_mobile
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tide_prelude:
+    path: ../../utility/tide_prelude
+  tide_design_system:
+    path: ../../utility/tide_design_system
+  tide_di:
+    path: ../../utility/tide_di
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  tide_analysis:
+    path: ../../utility/tide_analysis
+
+flutter:
+  uses-material-design: true

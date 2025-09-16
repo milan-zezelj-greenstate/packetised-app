@@ -1,0 +1,28 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "fpdart",
+      "rootUri": "file:///Users/milanzezelj/.pub-cache/hosted/pub.dev/fpdart-1.1.1",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    },
+    {
+      "name": "tide_analysis",
+      "rootUri": "../../tide_analysis",
+      "packageUri": "lib/",
+      "languageVersion": "3.9"
+    },
+    {
+      "name": "tide_prelude",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.9"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.9.2",
+  "flutterRoot": "file:///Users/milanzezelj/fvm/versions/3.35.3",
+  "flutterVersion": "3.35.3",
+  "pubCache": "file:///Users/milanzezelj/.pub-cache"
+}

@@ -1,0 +1,28 @@
+name: tide_design_system
+description: Design system
+version: 0.0.1
+publish_to: none
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: ^2.3.2
+  json_schema: ^5.2.1
+
+dev_dependencies:
+  tide_analysis:
+    path: ../tide_analysis
+  tide_prelude:
+    path: ../tide_prelude
+  tide_di:
+    path: ../tide_di
+  injectable_generator: ^2.4.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/src/theme/

@@ -1,0 +1,28 @@
+{
+  "roots": [
+    "tide_prelude"
+  ],
+  "packages": [
+    {
+      "name": "tide_prelude",
+      "version": "0.0.1",
+      "dependencies": [
+        "fpdart"
+      ],
+      "devDependencies": [
+        "tide_analysis"
+      ]
+    },
+    {
+      "name": "tide_analysis",
+      "version": "0.0.1",
+      "dependencies": []
+    },
+    {
+      "name": "fpdart",
+      "version": "1.1.1",
+      "dependencies": []
+    }
+  ],
+  "configVersion": 1
+}

@@ -1,0 +1,738 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "required": [
+        "border-radius",
+        "spacing",
+        "border-width",
+        "colors",
+        "component-radius"
+    ],
+    "properties": {
+        "border-radius": {
+            "type": "object",
+            "required": [
+                "xxs",
+                "xs",
+                "s",
+                "m",
+                "l",
+                "xl",
+                "xxl"
+            ],
+            "properties": {
+                "xxs": {
+                    "type": "number"
+                },
+                "xs": {
+                    "type": "number"
+                },
+                "s": {
+                    "type": "number"
+                },
+                "m": {
+                    "type": "number"
+                },
+                "l": {
+                    "type": "number"
+                },
+                "xl": {
+                    "type": "number"
+                },
+                "xxl": {
+                    "type": "number"
+                }
+            },
+            "additionalProperties": false
+        },
+        "spacing": {
+            "type": "object",
+            "required": [
+                "s1",
+                "s2",
+                "s3",
+                "s4",
+                "s5",
+                "s6",
+                "s7",
+                "s8",
+                "s9",
+                "s10",
+                "s11",
+                "s12",
+                "s13",
+                "s14",
+                "s15",
+                "s16",
+                "s17"
+            ],
+            "properties": {
+                "s1": {
+                    "type": "number"
+                },
+                "s2": {
+                    "type": "number"
+                },
+                "s3": {
+                    "type": "number"
+                },
+                "s4": {
+                    "type": "number"
+                },
+                "s5": {
+                    "type": "number"
+                },
+                "s6": {
+                    "type": "number"
+                },
+                "s7": {
+                    "type": "number"
+                },
+                "s8": {
+                    "type": "number"
+                },
+                "s9": {
+                    "type": "number"
+                },
+                "s10": {
+                    "type": "number"
+                },
+                "s11": {
+                    "type": "number"
+                },
+                "s12": {
+                    "type": "number"
+                },
+                "s13": {
+                    "type": "number"
+                },
+                "s14": {
+                    "type": "number"
+                },
+                "s15": {
+                    "type": "number"
+                },
+                "s16": {
+                    "type": "number"
+                },
+                "s17": {
+                    "type": "number"
+                }
+            },
+            "additionalProperties": false
+        },
+        "border-width": {
+            "type": "object",
+            "required": [
+                "s",
+                "m",
+                "l"
+            ],
+            "properties": {
+                "s": {
+                    "type": "number"
+                },
+                "m": {
+                    "type": "number"
+                },
+                "l": {
+                    "type": "number"
+                }
+            },
+            "additionalProperties": false
+        },
+        "colors": {
+            "type": "object",
+            "required": [
+                "light",
+                "dark"
+            ],
+            "properties": {
+                "light": {
+                    "type": "object",
+                    "properties": {
+                        "text-heading-primary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-body-primary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-body-secondary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-disabled": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-on-disabled": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-2": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-2-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-2-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-3": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-3-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-action-3-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-on-action": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-success": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-success-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-success-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-warning": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-warning-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-warning-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-error": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-error-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-error-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-information": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-information-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "text-information-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-primary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-primary-inverted": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-secondary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-secondary-inverted": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-tertiary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-field": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-field-inverted": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-disabled": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-disabled-inverted": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-1": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-1-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-1-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-1-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-2": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-2-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-2-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-2-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-3": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-3-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-3-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-action-3-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-success": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-success-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-success-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-success-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-error": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-error-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-error-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-error-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-warning": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-warning-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-warning-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-warning-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-information": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-information-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-information-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "surface-information-light": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-primary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-primary-inverted": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-primary-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-primary-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-divider": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-2": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-2-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-2-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-3": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-3-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-action-3-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-information": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-information-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-information-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-success": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-success-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-success-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-warning": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-warning-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-warning-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-error": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-error-hover": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "border-error-pressed": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-default": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-neutral": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-disabled": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-action": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-action-2": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-action-3": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-error": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-warning": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-success": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-on-action-primary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        },
+                        "icon-on-action-secondary": {
+                            "type": "string",
+                            "pattern": "^#[A-Fa-f0-9]{6}$"
+                        }
+                    },
+                    "required": [
+                        "text-heading-primary",
+                        "text-body-primary",
+                        "text-body-secondary",
+                        "text-disabled",
+                        "text-on-disabled",
+                        "text-action",
+                        "text-action-hover",
+                        "text-action-pressed",
+                        "text-action-2",
+                        "text-action-2-hover",
+                        "text-action-2-pressed",
+                        "text-action-3",
+                        "text-action-3-hover",
+                        "text-action-3-pressed",
+                        "text-on-action",
+                        "text-success",
+                        "text-success-hover",
+                        "text-success-pressed",
+                        "text-warning",
+                        "text-warning-hover",
+                        "text-warning-pressed",
+                        "text-error",
+                        "text-error-hover",
+                        "text-error-pressed",
+                        "text-information",
+                        "text-information-hover",
+                        "text-information-pressed",
+                        "surface-primary",
+                        "surface-primary-inverted",
+                        "surface-secondary",
+                        "surface-secondary-inverted",
+                        "surface-tertiary",
+                        "surface-field",
+                        "surface-field-inverted",
+                        "surface-disabled",
+                        "surface-disabled-inverted",
+                        "surface-action-1",
+                        "surface-action-1-hover",
+                        "surface-action-1-pressed",
+                        "surface-action-1-light",
+                        "surface-action-2",
+                        "surface-action-2-hover",
+                        "surface-action-2-pressed",
+                        "surface-action-2-light",
+                        "surface-action-3",
+                        "surface-action-3-hover",
+                        "surface-action-3-pressed",
+                        "surface-action-3-light",
+                        "surface-success",
+                        "surface-success-hover",
+                        "surface-success-pressed",
+                        "surface-success-light",
+                        "surface-error",
+                        "surface-error-hover",
+                        "surface-error-pressed",
+                        "surface-error-light",
+                        "surface-warning",
+                        "surface-warning-hover",
+                        "surface-warning-pressed",
+                        "surface-warning-light",
+                        "surface-information",
+                        "surface-information-hover",
+                        "surface-information-pressed",
+                        "surface-information-light",
+                        "border-primary",
+                        "border-primary-inverted",
+                        "border-primary-hover",
+                        "border-primary-pressed",
+                        "border-divider",
+                        "border-action",
+                        "border-action-hover",
+                        "border-action-pressed",
+                        "border-action-2",
+                        "border-action-2-hover",
+                        "border-action-2-pressed",
+                        "border-action-3",
+                        "border-action-3-hover",
+                        "border-action-3-pressed",
+                        "border-information",
+                        "border-information-hover",
+                        "border-information-pressed",
+                        "border-success",
+                        "border-success-hover",
+                        "border-success-pressed",
+                        "border-warning",
+                        "border-warning-hover",
+                        "border-warning-pressed",
+                        "border-error",
+                        "border-error-hover",
+                        "border-error-pressed",
+                        "icon-default",
+                        "icon-neutral",
+                        "icon-disabled",
+                        "icon-action",
+                        "icon-action-2",
+                        "icon-action-3",
+                        "icon-error",
+                        "icon-warning",
+                        "icon-success",
+                        "icon-on-action-primary",
+                        "icon-on-action-secondary"
+                    ]
+                },
+                "dark": {
+                    "$ref": "#/properties/colors/properties/light"
+                }
+            }
+        
+        },
+        "component-radius": {
+            "type": "object",
+            "required": [
+                "buttons",
+                "inputs",
+                "cards"
+            ],
+            "properties": {
+                "buttons": {
+                    "type": "object",
+                    "required": [
+                        "s",
+                        "m",
+                        "l"
+                    ],
+                    "properties": {
+                        "s": {
+                            "type": "number"
+                        },
+                        "m": {
+                            "type": "number"
+                        },
+                        "l": {
+                            "type": "number"
+                        }
+                    },
+                    "additionalProperties": false
+                },
+                "inputs": {
+                    "type": "object",
+                    "required": [
+                        "s",
+                        "m"
+                    ],
+                    "properties": {
+                        "s": {
+                            "type": "number"
+                        },
+                        "m": {
+                            "type": "number"
+                        }
+                    },
+                    "additionalProperties": false
+                },
+                "cards": {
+                    "type": "object",
+                    "required": [
+                        "s",
+                        "m",
+                        "l"
+                    ],
+                    "properties": {
+                        "s": {
+                            "type": "number"
+                        },
+                        "m": {
+                            "type": "number"
+                        },
+                        "l": {
+                            "type": "number"
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            },
+            "additionalProperties": false
+        }
+    },
+    "additionalProperties": false
+}
